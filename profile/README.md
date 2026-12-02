@@ -1,4 +1,4 @@
- # AwayDeck
+    # AwayDeck
 
     Steer AI coding agents running on your own computer from your phone (iPhone and Android).
 
